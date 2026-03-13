@@ -33,7 +33,7 @@
         <td>1</td>
         <td>Shrihari R kesti</td>
         <td>104</td>
-        <td>01fe25bcs071</td>
+        <td>01FE25BCS071</td>
         <td>01FE25BCS071@kletech.ac.in</td>
         <td>7821038548</td>
     </tr>
