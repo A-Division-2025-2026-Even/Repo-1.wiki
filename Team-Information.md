@@ -32,7 +32,7 @@
     <tr>
         <td>1</td>
         <td>Shrihari R kesti</td>
-        <td>01</td>
+        <td>104</td>
         <td>01fe25bcs071</td>
         <td>01FE25BCS071@kletech.ac.in</td>
         <td>7821038548</td>
@@ -40,7 +40,7 @@
     <tr>
         <td>2</td>
         <td>Prachi Achari</td>
-        <td>02</td>
+        <td>113</td>
         <td>01FE25BCS083</td>
         <td>01fe25bcs083@kletech.ac.in</td>
         <td>8618313650</td>
@@ -48,7 +48,7 @@
     <tr>
         <td>3</td>
         <td>obed Billa</td>
-        <td>03</td>
+        <td>125</td>
         <td>01FE25BCS004</td>
         <td>01fe25bcs004@kletech.ac.in</td>
         <td>9591075686</td>
@@ -56,7 +56,7 @@
     <tr>
         <td>4</td>
         <td>Avani Aminbhavi</td>
-        <td>04</td>
+        <td>127</td>
         <td>01FE25BCS006</td>
         <td>01fe25bcs006@kletech.ac.in</td>
         <td>9353737774</td>
@@ -64,7 +64,7 @@
     <tr>
         <td>5</td>
         <td>Preeti Mugad</td>
-        <td>05</td>
+        <td>128</td>
         <td>01FE25BCS007</td>
         <td>01fe25bcs007@kletech.ac.in</td>
         <td>9036214797</td>
