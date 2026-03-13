@@ -31,43 +31,43 @@
     </tr>
     <tr>
         <td>1</td>
-        <td>Aditya R Hanumanahalli</td>
+        <td>Shrihari R kesti</td>
         <td>01</td>
-        <td>01fe25bcs106</td>
-        <td>rhaditya798@gmail.com</td>
-        <td>9902328524</td>
+        <td>01fe25bcs071</td>
+        <td>01FE25BCS071@kletech.ac.in</td>
+        <td>7821038548</td>
     </tr>
     <tr>
         <td>2</td>
-        <td>Abdul</td>
+        <td>Prachi Achari</td>
         <td>02</td>
-        <td>1AB23CS002</td>
-        <td>rahul@email.com</td>
-        <td>9876543211</td>
+        <td>01FE25BCS083</td>
+        <td>01fe25bcs083@kletech.ac.in</td>
+        <td>8618313650</td>
     </tr>
     <tr>
         <td>3</td>
-        <td>Padmavati</td>
+        <td>obed Billa</td>
         <td>03</td>
-        <td>1AB23CS003</td>
-        <td>sneha@email.com</td>
-        <td>9876543212</td>
+        <td>01FE25BCS004</td>
+        <td>01fe25bcs004@kletech.ac.in</td>
+        <td>9591075686</td>
     </tr>
     <tr>
         <td>4</td>
-        <td>Vidya jadekar</td>
+        <td>Avani Aminbhavi</td>
         <td>04</td>
-        <td>1AB23CS004</td>
-        <td>arjun@email.com</td>
-        <td>9876543213</td>
+        <td>01FE25BCS006</td>
+        <td>01fe25bcs006@kletech.ac.in</td>
+        <td>9353737774</td>
     </tr>
     <tr>
         <td>5</td>
-        <td>Zeeshan</td>
+        <td>Preeti Mugad</td>
         <td>05</td>
-        <td>1AB23CS005</td>
-        <td>priya@email.com</td>
-        <td>9876543214</td>
+        <td>01FE25BCS007</td>
+        <td>01fe25bcs007@kletech.ac.in</td>
+        <td>9036214797</td>
     </tr>
 </table>
 
