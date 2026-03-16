@@ -1,1 +1,1 @@
-INFO
+HOME
