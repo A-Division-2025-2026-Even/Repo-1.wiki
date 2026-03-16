@@ -1,4 +1,5 @@
-# TEAM Number - 1: Product Specifications
+# TEAM Number - 1: Question and Answer
+
 
 | Questions | Answers | Objective | Function |
 | :--- | :--- | :---: | :---: |
