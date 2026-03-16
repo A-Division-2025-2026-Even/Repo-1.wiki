@@ -56,14 +56,7 @@ FUNCTIONAL CLUSTERING
 
 # Functional Clustering: RC Mechanized Transformer Car
 
-| 1. CONTROL SYSTEM | 2. POWER MANAGEMENT | 3. SENSOR SYSTEM | 4. MECHANICAL SYSTEM | 5. VISUAL & AUDIO FEEDBACK |
-|---|---|---|---|---|
-| **Central Unit & Comms** | **Power System** | **Awareness & Alert** | **Actuation & Drives** | **System Feedback** |
-| Remote Command Signal Reception | Power Supply | Obstacle Detection | Hinge Rotation | LED Lights |
-| Signal Decoding | Low Power Detection | Indication | Transformation of Motion | Sound Effects |
-| Mode Switching | Voltage Regulation |  | Build Body | Mode Indicators |
-| Signal Synchronization | Power Backup Control |  | Movement of the Car |  |
-|  | Battery Management |  |  |  |
+<img width="1024" height="668" alt="image" src="https://github.com/user-attachments/assets/024a6ee2-f6a0-41d2-8b3a-d8b004bfc129" />
 
 ---
 
@@ -130,4 +123,3 @@ INTERACTION BETWEEN SUBSYSTEMMS
 | Data      | data | yes | - | yes |
 | Material  | - | - | - | - |
 
-<img width="1024" height="668" alt="image" src="https://github.com/user-attachments/assets/0e992499-c553-44f6-848a-d6ee69eab41b" />
