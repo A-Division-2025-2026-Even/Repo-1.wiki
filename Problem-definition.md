@@ -34,6 +34,9 @@ Identifying client's objectives
 | 5 | Portable |
 | 6 | Easy to use |
 
+Problem definition version 1.1
+1.Designing  a RC mechanized toy transformer car. The objective of this project is to design a  water resistant,durable  PLA  plastic and Rubber,safe for children, a USB smart charger.                                                                           
+
 Identifying Constraints
 
 ### 3.4 Identifying Constraints
@@ -50,3 +53,29 @@ Identifying Constraints
 | 8 | Water resistant body |
 | 9 | DC motor based mechanism |
 | 10 | Uses 2.4 GHz digital signal for communication |
+
+Problem Definition version 1.2
+2.Designing  a RC mechanized toy transformer carThe toy should be constructed using functions like around 25-30 minutes of play, variable speed modes, high torque 360 degree rotation , 25 cm size, featured LED lights and engine sounds,use DC motor,features independent suspension,  when obstacle is detected the car automatically stops, 2.4 Ghz  digital signal , has built in hidden antenna.                                                                                                                                                                                                                                                                   
+
+
+Establishing the Functions
+## Activity 1: Functions of RC Mechanized Toy
+
+| Sl. No. | Functions from User Perspective | Functions from Designer Perspective |
+| :---: | :--- | :--- |
+| 1 | Move forward and Backward | Read the remote signal. |
+| 2 | Turn Right and Left | Optimize power consumption & Battery Selection. |
+| 3 | Breaks instantly on commands. | Triggers the piezo buzzer. |
+| 4 | stands upright without falling. | Detects objects using ultrasound |
+| 5 | Moves Arms While standing | Manage high rpm motors and proper gear ratio. |
+| 6 | Adjusts speed With the trigger. | Modulates the audio volume |
+| 7 | Stops quickly when commanded. | Generates a Wi-Fi/ Bluetooth hotspot |
+| 8 | Toggles sounds on and off. | Design Proper wheel size & suspension system. |
+| 9 | Signals When the battery is low. | opens the outer shell panels |
+| 10 | Spins 360 degrees as a robot. | increases the torque for steering rotation. |
+| 11 | Transforms with one button. | Coordinates all moving joint parts |
+| 12 | Drifts on smooth floor surfaces. | Rotates the servo motor shafts |
+| 13 | Monitors the battery voltage levels | Coordinates all moving joint parts |
+| 14 | Balances the robot on its legs. | Receives the radio Controlled signal |
+| 15 | Beeps when Robot standing. | Moves the metal arm linkages |
+| 16 | Turn headlights on and off | Lifts the heavy upper chassis |
