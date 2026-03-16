@@ -22,24 +22,21 @@
 | Weight of car? | it weighs approximately 850 grams | | |
 
 Identifying client's objectives
-## Activity 1: TEAM 1 Functions
 
-| No. | Functions from User Perspective | Functions from Technical Perspective |
-| :--- | :--- | :--- |
-| 1 | Move forward and Backward | Read the remote signal. |
-| 2 | Turn Right and Left | Optimize power consumption. |
-| 3 | Breaks instantly on commands. | Triggers the piezo buzzer. |
-| 4 | stands upright without falling. | Detects objects using ultrasonic sensor. |
-| 5 | Moves Arms While standing | Manage high rpm motors and torque. |
-| 6 | Adjusts speed with the trigger. | Modulates the audio volume. |
-| 7 | Stops quickly when commanded. | Generates a Wi-Fi/Bluetooth signal. |
-| 8 | Toggles sounds on and off. | Design Proper wheel size & gear ratio. |
-| 9 | Signals When the battery is low. | opens the outer shell panels. |
-| 10 | Spins 360 degrees as a robot. | increases the torque for standing. |
-| 11 | Transforms with one button. | Coordinates all moving joints. |
-| 12 | Drifts on smooth floor surfaces. | Rotates the servo motor slowly. |
-| 13 | Monitors the battery voltage levels | Coordinates all moving joints. |
-| 14 | Balances the robot on its legs. | Receives the radio Control signal. |
-| 15 | Beeps when Robot standing. | Moves the metal arm linkages. |
-| 16 | Turn headlights on and off | Lifts the heavy upper chassis. |
-| 17 | Detect and stop for obstacles | |
+## User Perspective
+
+1. User can control the car using a remote controller.
+2. User can move the car forward, backward, left, and right.
+3. User can switch between car mode and transformer mode.
+4. User can see LED lights when the car is active.
+5. User can hear sound effects during transformation.
+6. User can receive indication when an obstacle is detected.
+7. User can easily operate the toy without complex setup.
+8. User can enjoy visual and audio feedback while playing.
+9. User can recharge the battery for continuous use.
+10. User can experience smooth movement of the car.
+11. User can see mode indicators to know the current mode.
+12. User can safely use the toy with stable power management.
+13. User can observe automatic actions when sensors detect objects.
+14. User can control the transformation of the robot structure.
+15. User can use the toy for entertainment and learning robotics concepts.
