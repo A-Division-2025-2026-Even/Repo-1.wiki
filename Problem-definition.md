@@ -81,4 +81,4 @@ Establishing the Functions
 | 16 | Turn headlights on and off | Lifts the heavy upper chassis |
 
 Problem Definition version 1.3
-3.Designing  a RC mechanized toy transformer carHowever, the design has several constraints like the range is upto 50-70 meters , 8-9 years kids only give preference, weight is approx 850 grams
+Designing  a RC mechanized toy transformer carHowever, the design has several constraints like the range is upto 50-70 meters , 8-9 years kids only give preference, weight is approx 850 grams
