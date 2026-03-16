@@ -129,3 +129,5 @@ INTERACTION BETWEEN SUBSYSTEMMS
 | Spatial   | - | - | yes | - |
 | Data      | data | yes | - | yes |
 | Material  | - | - | - | - |
+
+<img width="1024" height="668" alt="image" src="https://github.com/user-attachments/assets/0e992499-c553-44f6-848a-d6ee69eab41b" />
