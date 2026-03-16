@@ -66,3 +66,14 @@ FUNCTIONAL CLUSTERING
 |  | Battery Management |  |  |  |
 
 ---
+
+SUBSYSTEM LIST
+### Activity 2.2 : Subsystem List
+
+| SL. No. | Subsystem |
+| :---: | :--- |
+| 1 | Control system |
+| 2 | Power Management |
+| 3 | Sensor system |
+| 4 | Mechanical System |
+| 5 | Visual & Audio Feedback |
