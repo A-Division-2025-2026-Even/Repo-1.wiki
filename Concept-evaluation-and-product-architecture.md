@@ -77,3 +77,55 @@ SUBSYSTEM LIST
 | 3 | Sensor system |
 | 4 | Mechanical System |
 | 5 | Visual & Audio Feedback |
+
+INTERACTION BETWEEN SUBSYSTEMMS
+
+# System Interaction Matrix – RC Mechanized Transformer Car
+
+## Control System
+
+| Parameter | Power Management | Sensor System | Mechanical System | Visual & Audio Feedback |
+|-----------|-----------------|---------------|------------------|-------------------------|
+| Spatial   | yes | yes | yes | - |
+| Data      | yes | - | - | yes |
+| Material  | - | - | - | - |
+
+---
+
+## Power Management
+
+| Parameter | Control System | Sensor System | Mechanical System | Visual & Audio Feedback |
+|-----------|---------------|---------------|------------------|-------------------------|
+| Spatial   | - | - | yes | - |
+| Data      | yes | yes | - | yes |
+| Material  | - | - | - | - |
+
+---
+
+## Sensor System
+
+| Parameter | Control System | Power Management | Mechanical System | Visual & Audio Feedback |
+|-----------|---------------|-----------------|------------------|-------------------------|
+| Spatial   | - | - | yes | - |
+| Data      | data | yes | - | yes |
+| Material  | - | - | - | - |
+
+---
+
+## Mechanical System
+
+| Parameter | Control System | Sensor System | Power Management | Visual & Audio Feedback |
+|-----------|---------------|--------------|-----------------|-------------------------|
+| Spatial   | - | - | - | - |
+| Data      | yes | yes | yes | yes |
+| Material  | - | - | - | - |
+
+---
+
+## Visual & Audio Feedback
+
+| Parameter | Control System | Sensor System | Mechanical System | Power Management |
+|-----------|---------------|--------------|------------------|-----------------|
+| Spatial   | - | - | yes | - |
+| Data      | data | yes | - | yes |
+| Material  | - | - | - | - |
