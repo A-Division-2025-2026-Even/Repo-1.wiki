@@ -23,20 +23,13 @@
 
 Identifying client's objectives
 
-## User Perspective
+### 3.3 Identifying client's objectives
 
-1. User can control the car using a remote controller.
-2. User can move the car forward, backward, left, and right.
-3. User can switch between car mode and transformer mode.
-4. User can see LED lights when the car is active.
-5. User can hear sound effects during transformation.
-6. User can receive indication when an obstacle is detected.
-7. User can easily operate the toy without complex setup.
-8. User can enjoy visual and audio feedback while playing.
-9. User can recharge the battery for continuous use.
-10. User can experience smooth movement of the car.
-11. User can see mode indicators to know the current mode.
-12. User can safely use the toy with stable power management.
-13. User can observe automatic actions when sensors detect objects.
-14. User can control the transformation of the robot structure.
-15. User can use the toy for entertainment and learning robotics concepts.
+| Sl no. | Objectives |
+|------|-------------|
+| 1 | Fully automatic bot |
+| 2 | Lightweight |
+| 3 | Economical |
+| 4 | Eco-friendly |
+| 5 | Portable |
+| 6 | Easy to use |
