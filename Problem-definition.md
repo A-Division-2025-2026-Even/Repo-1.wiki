@@ -33,3 +33,20 @@ Identifying client's objectives
 | 4 | Eco-friendly |
 | 5 | Portable |
 | 6 | Easy to use |
+
+Identifying Constraints
+
+### 3.4 Identifying Constraints
+
+| Sl no. | Constraints |
+|------|-------------|
+| 1 | Budget limited for the project |
+| 2 | Operating range limited to 50–70 meters |
+| 3 | Suitable only for children of age 8–9 years |
+| 4 | Weight of the toy should be approximately 850 grams |
+| 5 | Size of the car around 25 cm |
+| 6 | Play time limited to around 25–30 minutes |
+| 7 | Material should be PLA plastic and rubber for durability |
+| 8 | Water resistant body |
+| 9 | DC motor based mechanism |
+| 10 | Uses 2.4 GHz digital signal for communication |
