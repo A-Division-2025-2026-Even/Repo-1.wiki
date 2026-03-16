@@ -52,44 +52,17 @@ JUSTIFICATIONS FOR SCORE GIVEN
 | Operations | 8 | | |
 | Body / Chassis | 6 | | |
 
-FUNCTION CLUSTERING
+FUNCTIONAL CLUSTERING
+
 # Functional Clustering: RC Mechanized Transformer Car
 
-## 1. CONTROL SYSTEM
-**Central Unit & Comms**
-* Remote Command Signal Reception
-* Signal Decoding
-* Mode Switching
+| 1. CONTROL SYSTEM | 2. POWER MANAGEMENT | 3. SENSOR SYSTEM | 4. MECHANICAL SYSTEM | 5. VISUAL & AUDIO FEEDBACK |
+|---|---|---|---|---|
+| **Central Unit & Comms** | **Power System** | **Awareness & Alert** | **Actuation & Drives** | **System Feedback** |
+| Remote Command Signal Reception | Power Supply | Obstacle Detection | Hinge Rotation | LED Lights |
+| Signal Decoding | Low Power Detection | Indication | Transformation of Motion | Sound Effects |
+| Mode Switching | Voltage Regulation |  | Build Body | Mode Indicators |
+| Signal Synchronization | Power Backup Control |  | Movement of the Car |  |
+|  | Battery Management |  |  |  |
 
 ---
-
-## 2. POWER MANAGEMENT
-**Power System**
-* Power Supply
-* Low Power Detection
-* Voltage Regulation
-* Power Backup Control
-
----
-
-## 3. SENSOR SYSTEM
-**Awareness & Alert**
-* Obstacle Detection
-* Indication
-
----
-
-## 4. MECHANICAL SYSTEM
-**Actuation & Drives**
-* Hinge Rotation
-* Transformation of Motion
-* Build Body
-
----
-
-## 5. VISUAL & AUDIO FEEDBACK
-**System Status**
-* LED Indicators
-* Sound Alerts
-* Movement Feedback
-*
