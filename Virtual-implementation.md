@@ -16,8 +16,7 @@
 <img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/072907fd-cb79-44dd-9804-fe7edbd2527d" />
 
 # Circuit Diagram
-<img width="1578" height="940" alt="image" src="https://github.com/user-attachments/assets/4bd60eb4-560b-4244-b3d8-9f2206f64564" />
-
+<img width="1472" height="817" alt="image" src="https://github.com/user-attachments/assets/b8e87c83-8ba6-4a8c-908b-c2a4686ebdc2" />
 
 
 
