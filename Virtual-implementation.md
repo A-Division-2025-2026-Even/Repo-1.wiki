@@ -17,6 +17,8 @@
 
 # Circuit Diagram
 <img width="1472" height="817" alt="image" src="https://github.com/user-attachments/assets/b8e87c83-8ba6-4a8c-908b-c2a4686ebdc2" />
+# FLOW CHART
+<img width="668" height="1024" alt="image" src="https://github.com/user-attachments/assets/5510f53f-846a-49d2-affa-fb374fe09640" />
 
 
 
