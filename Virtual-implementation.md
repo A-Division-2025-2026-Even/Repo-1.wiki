@@ -9,66 +9,14 @@
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/d8f9cb2a-2109-4fe3-9a08-4bc0dbe521fe" />
 <h2>CAR FRONT PART</h2>
 <img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/510e98bd-46bc-4111-b297-ccfd4a560ac9" />
+<h2>Wwidth="500" height="500" alt="image" src="https://github.com/user-attachments/assets/d8f9cb2a-2109-4fe3-9a08-4bc0dbe521fe" />
+<h2>CAR FRONT PART</h2>
+<img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/510e98bd-46bc-4111-b297-ccfd4a560ac9" />
 <h2>WHEELS</h2>
 <img width="500" height="500
 <img width="886" height="1280" alt="image" src="https://github.com/user-attachments/assets/da7c42e3-7e5a-4269-9fec-05a7182b3c8a" />
 <h2>CAR BACK</h2>
 <img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/072907fd-cb79-44dd-9804-fe7edbd2527d" />
-<!DOCTYPE html>
-<html lang="hi">
-<head>
-<meta charset="UTF-8">
-<style>
-  body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
-    color: #333;
-    max-width: 900px;
-    margin: 20px auto;
-    padding: 20px;
-  }
-  h2 {
-    color: #2c3e50;
-    border-bottom: 2px solid #3498db;
-    padding-bottom: 10px;
-  }
-  table {
-    border-collapse: collapse;
-    width: 100%;
-    margin-top: 20px;
-    background-color: #fff;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
-  }
-  th {
-    background-color: #3498db;
-    color: white;
-    text-align: left;
-    padding: 12px;
-    font-size: 15px;
-  }
-  td {
-    border: 1px solid #ddd;
-    padding: 10px;
-    font-size: 14px;
-  }
-  tr:nth-child(even) {
-    background-color: #f9f9f9;
-  }
-  tr:hover {
-    background-color: #f1f1f1;
-  }
-  .total-row {
-    font-weight: bold;
-    background-color: #ecf0f1 !important;
-  }
-  .spec-text {
-    font-style: italic;
-    color: #555;
-    font-size: 13px;
-  }
-</style>
-</head>
-<body>
 
 <h2>6.5 Bill of Materials (BOM)</h2>
 
