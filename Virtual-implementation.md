@@ -9,12 +9,8 @@
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/d8f9cb2a-2109-4fe3-9a08-4bc0dbe521fe" />
 <h2>CAR FRONT PART</h2>
 <img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/510e98bd-46bc-4111-b297-ccfd4a560ac9" />
-<h2>Wwidth="500" height="500" alt="image" src="https://github.com/user-attachments/assets/d8f9cb2a-2109-4fe3-9a08-4bc0dbe521fe" />
-<h2>CAR FRONT PART</h2>
-<img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/510e98bd-46bc-4111-b297-ccfd4a560ac9" />
 <h2>WHEELS</h2>
-<img width="500" height="500
-<img width="886" height="1280" alt="image" src="https://github.com/user-attachments/assets/da7c42e3-7e5a-4269-9fec-05a7182b3c8a" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/da7c42e3-7e5a-4269-9fec-05a7182b3c8a" />
 <h2>CAR BACK</h2>
 <img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/072907fd-cb79-44dd-9804-fe7edbd2527d" />
 
