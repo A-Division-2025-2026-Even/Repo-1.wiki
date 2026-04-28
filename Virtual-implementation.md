@@ -114,12 +114,47 @@
 
 </body>
 </html>
-# Circuit Diagram
-<img width="147" height="817" alt="image" src="https://github.com/user-attachments/assets/b8e87c83-8ba6-4a8c-908b-c2a4686ebdc2" />
-# FLOW CHART
-<img width="668" height="1024" alt="image" src="https://github.com/user-attachments/assets/5510f53f-846a-49d2-affa-fb374fe09640" /><img width="147" height="817" alt="image" src="https://github.com/user-attachments/assets/b8e87c83-8ba6-4a8c-908b-c2a4686ebdc2" />
-# FLOW CHART
-<img width="668" height="1024" alt="image" src="https://github.com/user-attachments/assets/5510f53f-846a-49d2-affa-fb374fe09640" />
+# 🤖 RC Mechanized Transformer Car Project
 
+This repository contains the virtual implementation, Bill of Materials (BOM), and calculations for the RC Mechanized Transformer Car.
+
+## 📊 Bill of Materials (BOM)
+
+| Part Name | Specification / Function | Qty | Estimated Price (Rs.) |
+| :--- | :--- | :--- | :--- |
+| **ESP32 Dev Board** | Dual-core, Wi-Fi + Bluetooth, 3.3V Logic | 1 | 300 |
+| **MG90S Servo** | Metal Gear, 2.2kg/cm Torque, Micro size | 4 | 600 |
+| **Hobby BO Motor** | 150 RPM, High Torque Gear Motor | 2 | 160 |
+| **L298N Driver** | Dual H-Bridge Motor Controller, 2A output | 1 | 120 |
+| **Li-ion Battery** | 7.4V (2S Pack), High Discharge Rate | 1 | 300 |
+| **Stepper & Driver** | 28BYJ-48 Motor with ULN2003 Board | 1 Set | 230 |
+| **IR Sensor** | Proximity/Obstacle detection module | 1 | 80 |
+| **Wheels** | 65mm Rubber Grip, BO Motor compatible | 4 | 200 |
+| **Power Switch** | ON/OFF Toggle Switch for Battery | 1 | 20 |
+| **Hinges & Rods** | Mechanical joints for Transformation | 1 Set | 250 |
+| **Jumper Wires** | M-M, M-F, F-F connections | 1 Set | 120 |
+| **ESTIMATED COST** | | | **Rs. 2,960** |
+
+---
+
+## 📐 Technical Specifications & Calculations
+
+Based on the engineering design and material analysis:
+
+* **Chassis Material**: Acrylic Sheet (Density: 1.19 g/cm³)
+* **Total Calculated Mass**: ~650.56 grams
+* **Lifting Torque Required**: 4.2366 kg-cm (Handled by MG996R/MG90S)
+* **Front Mechanism Torque**: 0.5315 kg-cm (Handled by SG90/MG90S)
+* **Drive System**: 100-150 RPM Metal Gear BO Motors
+
+---
+
+## 🛠️ Hardware Setup
+
+1. **Microcontroller**: ESP32 Dev Board for wireless control.
+2. **Motor Control**: L298N Bridge for driving the wheels.
+3. **Power Management**: 12V 5A Adapter (or 7.4V Li-ion for mobility).
+4. **Sensors**: IR Sensor for obstacle avoidance.
+5.
 
 
