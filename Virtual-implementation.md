@@ -14,7 +14,7 @@
 <h2>CAR BACK</h2>
 <img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/072907fd-cb79-44dd-9804-fe7edbd2527d" />
 
-<h2>6.5 Bill of Materials (BOM)</h2>
+
 
 
 <table>
