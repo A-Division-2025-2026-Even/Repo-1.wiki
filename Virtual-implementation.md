@@ -158,3 +158,4 @@ Based on the engineering design and material analysis:
 5.
 
 
+<img width="1024" height="559" alt="circuit diagra" src="https://github.com/user-attachments/assets/04f4ec56-5766-4f3a-a630-592cf17134f9" />
