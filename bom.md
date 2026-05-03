@@ -1,19 +1,28 @@
-## Project Components Table
+## Project Parts Table
 
-| Sl.No | Part Name / Drawing            | Dimensions (L×B×H cm) | Material                     | Specification                                   | Qty   | Fabrication Process          | Weight    |
-|------:|------------------------------|-----------------------|------------------------------|------------------------------------------------|-------|-------------------------------|-----------|
-| 1     | ESP32 Dev Board              | 6.3 × 5 × 1.5          | Microcontroller Board        | Dual-core, Wi-Fi + Bluetooth, 3.3V Logic       | 1     | Mount using spacers/screws   | 12 g      |
-| 2     | SG90S Servo                  | 2.3 × 1.2 × 2.8        | Metal Gear Servo Motor       | Metal Gear, 2.2kg/cm Torque, Micro size        | 2     | Fix using brackets           | 9 g       |
-| 3     | Hobby BO Motor               | 5 × 2.2 × 2.3          | DC Gear Motor                | 150 RPM, High Torque Gear Motor                | 2     | Clamp to Chassis             | 40 g      |
-| 4     | L298N Driver                 | 4.3 × 4.3 × 2.7        | Motor Driver Module          | Dual H-Bridge Motor Controller, 2A output      | 1     | Screw mounting               | 30 g      |
-| 5     | Servo Motor (MG995S)         | 4.5 × 2 × 4.2          | Servo Motor                  | 28BYJ-48 Motor with ULN2003 Board              | 1     | Screw mounting               | 55 g      |
-| 6     | Wheels                       | 4 × 1.8 × 4            | Rubber Wheels                | 65mm Rubber Grip, BO Motor compatible          | 4     | Press-fit                    | 68.86 g   |
-| 7     | Toggle Switch                | 0.8 × 0.55 × 0.55      | Electrical Switch            | ON/OFF Toggle Switch for Battery               | 1     | Panel mount + solder         | 0.2356 g  |
-| 8     | Hinges                       | 2 × 1 × 2              | Metal/Plastic Hinges         | Mechanical joints for transformation           | 2     | Drill + screw fitting        | 4.96 g    |
-| 9     | Connecting Wires             | 2 × 0.5 × 2            | Electrical Wires             | M-M, M-F, F-F connections                      | 1 set | No fabrication               | 4.96 g    |
-| 10    | Linkage Rods                 | 8 × 0.7 × 0.5          | PLA Rods                     | Structural support rods                        | 4     | —                            | 3.47 g    |
-| 11    | Lifting Middle Rod           | 8 × 0.15 × 0.15        | PLA Rods                     | —                                              | 1     | —                            | 4.1753 g  |
-| 12    | Connecting Part (Motor & Rod)| —                      | —                            | —                                              | 1     | —                            | 0.53 g    |
-| 13    | Acrylic Sheet                | 25 × 15 × 0.3          | Acrylic                      | Base structure                                 | 1     | —                            | 133.875 g |
-| 14    | PLA Material                 | 25 × 15 × 14           | PLA                          | 3D printing material                           | 1     | —                            | 516.68 g  |
-| 15    | Jumper Wires                 | —                      | Electrical Wires             | Breadboard connections                         | 1 set | —                            | —         |
+### Electrical Parts
+
+| Sl. No. | Part Name / Drawing | Dimensions (L×B×H cm) | Name of the Material        |
+|--------:|--------------------|-----------------------|-----------------------------|
+| 1       | ESP32 Dev Board    | 6.3 × 5 × 1.5         | Microcontroller Board       |
+| 2       | SG90S Servo        | 2.3 × 1.2 × 2.8       | Metal Gear Servo Motor      |
+| 3       | Hobby BO Motor     | 5 × 2.2 × 2.3         | DC Gear Motor               |
+| 4       | L298N Driver       | 4.3 × 4.3 × 2.7       | Motor Driver Module         |
+| 5       | Servo Motor        | 4.5 × 2 × 4.2         | MG995S Servo Motor          |
+
+---
+
+### Mechanical Parts
+
+| Sl. No. | Part Name / Drawing                | Dimensions (L×B×H cm) | Name of the Material           |
+|--------:|-----------------------------------|-----------------------|--------------------------------|
+| 7       | Wheels                            | 4 × 1.8 × 4           | Rubber Wheels                  |
+| 8       | Wheel Shaft                       | 0.8 × 0.55 × 0.55     | Toggle Switch                  |
+| 9       | Hinges                            | 2 × 1 × 2             | Metal/Plastic Hinges and Rods  |
+| 10      | Front Support Part                | 2 × 0.5 × 2           | Connecting Wires               |
+| 11      | Linkage Rods                      | 8 × 0.7 × 0.5         | PLA Rods                       |
+| 12      | Lifting Middle Rod                | 8 × 0.15 × 0.15       | PLA Rods                       |
+| 13      | Connecting Part of Motor & Rod    | —                     | —                              |
+| 14      | Acrylic Sheet                     | 25 × 15 × 0.3         | Acrylic Sheet                  |
+| 15      | PLA                               | 25 × 15 × 14          | PLA                            |
+| 16      | Jumper Wires                      | —                     | —                              |
