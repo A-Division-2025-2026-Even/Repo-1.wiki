@@ -265,41 +265,7 @@ T = 3.18 / 9.8
 T = 0.3241
 T = 0.4862
 
-### Kinematic Torque & Adapter Selection Analysis
+ADAPTER SELECTION:
+POWER VALUE=2 * 5 * 1.2=12V
 
-The operational load profiles and structural power infrastructure for the mechanized transformer car are calculated systematically below:
-
-* **Total Structural Weight ($W$):** $538.31 \times 10 = \mathbf{5383.1 \text{ N}}$
-* **Friction Coefficient ($\mu$):** $0.13$ (Standard drive nut / lead screw interface)
-* **Net Horizontal Force Requirement ($F_h$):** $$F_h = 0.13 \times 5383.1\text{ N} = \mathbf{699.80\text{ N}}$$
-* **Factor of Safety (F.O.S):** $1.5$
-
-Integrating the dynamic threshold multiplier to prevent linkage binding under load:
-$$
-\begin{aligned}
-\text{Total Target Torque} &= 275\text{ N-mm} \times 1.5 \\
-&= \mathbf{413\text{ N-mm}}
-\end{aligned}
-$$
-
-> **Actuator Selection:** Based on the $413\text{ N-mm}$ torque profile, a **NEMA-17 Stepper Motor** (holding capacity up to $4.8\text{ kg-cm}$, optimal current rating of $2.5\text{A}$) is deployed to safely execute the physical transformations.
-
----
-
-### Power Infrastructure Optimization (5V Configuration)
-
-To drive the logic controls while optimizing current flow to the stepper drivers, the electrical load calculations follow a nominal 5V subsystem design matrix with a baseline execution factor:
-
-* **Nominal Operating Logic Voltage ($V$):** $5\text{ V}$
-* **System Power Calibration Multiplier:** $2$
-* **Safety Factor Coefficient ($S_f$):** $1.2$
-
-$$
-\begin{aligned}
-\text{Calculated Power Value} &= 2 \times 5\text{ V} \times 1.2 \\
-&= \mathbf{12\text{ V}}
-\end{aligned}
-$$
-
-**Hardware Verdict:** Based on this power analysis, a **12V-2A Power Adapter** is integrated. This delivers the ideal voltage potential to actuate the transformation gears via the motor driver while cleanly stepping down to sustain the onboard 5V processing logic sub-circuits without thermal throttling.
-
+BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS.
