@@ -266,6 +266,9 @@ T = 0.3241
 T = 0.4862
 
 ADAPTER SELECTION:
-POWER VALUE=2 * 5 * 1.2=12V
-
-BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS.
+Supply Voltage = 5V
+Current Required = 1.2A
+Power Required = V × I
+= 5 × 1.2
+= 6W
+Based on the calculations, a 5V–2A adapter is suitable to run the motors.
